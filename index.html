@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detector de Aura</title>
+<style>
+body{margin:0;background:#111;color:white;font-family:Arial;text-align:center;padding-top:60px}
+button{padding:20px 30px;font-size:22px;border:0;border-radius:20px;background:#ffcc00}
+#resultado{font-size:28px;margin-top:40px;line-height:1.6}
+</style>
+</head>
+<body>
+<h1>😎 DETECTOR DE AURA</h1>
+<p>Descobre sua aura e se você tá derretendo</p>
+<button onclick="detectar()">DETECTAR MINHA AURA</button>
+<div id="resultado"></div>
+<script>
+function detectar(){
+ let aura=Math.floor(Math.random()*10001)
+ let texto=aura>8000?'AURA LENDÁRIA 🔥':aura>5000?'AURA FORTE 😎':aura>2000?'AURA NORMAL 🙂':'AURA FRACA 😬'
+ let calor=Math.random()>0.5?'Você tá DERRETENDO 🫠':'Você tá de boa 🧊'
+ resultado.innerHTML=texto+'<br>'+aura+' de aura<br>'+calor
+}
+</script>
+</body>
+</html>
